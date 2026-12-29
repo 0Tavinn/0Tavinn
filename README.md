@@ -1,33 +1,101 @@
-## Opá! Seja bem vindo
-  
+<div align="center">
 
- [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Email][email-badge]][email-link] [![Gitlab][gitlab-badge]][gitlab-link] [![Discord][discord-badge]][discord-link] [![github-action-release-shield](https://img.shields.io/github/actions/workflow/status/lobehub/lobe-readme-wizard/release.yml?label=release&labelColor=black&logo=githubactions&logoColor=white&style=flat-square)  [![js-standard-style](https://img.shields.io/badge/code%20style-standard-brightgreen.svg?style=flat)](https://github.com/feross/standard)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:155e75,100:0ea5e9&height=220&section=header&text=Luiz%20Ot%C3%A1vio&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-stack%20%7C%20Dados%20%26%20IA&descAlignY=60&descSize=20" alt="Luiz Otávio — Desenvolvedor Full-stack, Dados e IA" width="100%" />
 
-[discord-shield]: https://img.shields.io/discord/1127171173982154893?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=flat-square
-[github-action-release-link]: https://github.com/lobehub/lobe-readme-wizard/actions/workflows/release.yml
-[email-badge]: https://img.shields.io/badge/-contatoluizotavosz@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white&link=mailto:contatoluizotavosz@gmail.com
-[email-link]: mailto:contatoluizotavosz@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
+![Recife](https://img.shields.io/badge/Recife%2FPE%20%C2%B7%20Remoto%20Brasil-155e75?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-[gitlab-badge]: https://img.shields.io/badge/-GitLab-292961?style=flat-square&logo=gitlab&logoColor=white
-[gitlab-link]: https://gitlab.com/mondeja
+</div>
 
-[discord-badge]: https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white
-[discord-link]: https://discord.com/users/mondeja.
+## Sobre mim
 
-[codespaces-link]: https://codespaces.new/lobehub/lobe-readme-wizard
+Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**, com experiência profissional em desenvolvimento web e análise de projetos, e atuação crescente em **dados e inteligência artificial** — de painéis e modelos de machine learning a agentes de IA com function calling e MCP.
 
-<code><img height="40" alt="javascript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="36" alt="typescript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="38" alt="react" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="36" alt="angular" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/angular/angular.png"></code>
-<code><img height="30" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>    
+- Experiência com aplicações web completas: front-end em React/Next.js, back-end em Node.js, Python e C#/.NET, APIs REST e bancos SQL
+- Projetos recentes em análise de dados, detecção de fraude com machine learning e assistentes/agentes de IA
+- Bootcamps concluídos em dados com Python, automação de dados e agentes de IA (Santander, Accenture e Bradesco, via DIO)
+- Inglês avançado
+- Aberto a oportunidades presenciais ou híbridas em Recife e região, ou remotas para todo o Brasil
 
- |
+## Stack
 
+**Front-end**
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
-> _Generate by [🧙‍♂️ Readme Wizard](https://github.com/lobehub/lobe-readme-wizard 'Generate lobe style product README by MAGIC')_
+**Back-end**
 
-[![back-to-top](https://img.shields.io/badge/-BACK_TO_TOP-black?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![APIs REST](https://img.shields.io/badge/APIs%20REST-0f172a?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
+**Dados e IA**
 
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Agentes de IA](https://img.shields.io/badge/Agentes%20de%20IA-155e75?style=flat-square&logo=openai&logoColor=white)
+![Engenharia de Prompt](https://img.shields.io/badge/Engenharia%20de%20Prompt-0ea5e9?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Cloud e ferramentas**
+
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0f172a?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+
+## Projetos em destaque
+
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [Data Pilot](https://github.com/0Tavinn/data-pilot) | Painel de vendas com chat que responde a partir dos dados, usando function calling com 10 ferramentas | Python, Streamlit, OpenRouter |
+| [Detecção de Fraude em Cartão de Crédito](https://github.com/0Tavinn/deteccao-fraude-cartao-credito) | Modelo de machine learning para transações fraudulentas — recall de 0,847 e F1 de 0,810 no teste, com análise SHAP | Python, scikit-learn, XGBoost |
+| [Lia — Assistente Virtual com IA](https://github.com/0Tavinn/assistente-virtual-ia) | Assistente de carreira em TI com base de conhecimento própria e recusa fora do escopo, avaliado em 25 perguntas | Python, Streamlit, OpenRouter |
+| [Chat Financeiro com MCP](https://github.com/0Tavinn/chat-financeiro-mcp) | Chat financeiro em português com integração MCP (Pluggy e Plaid) — [app no ar](https://0tavinn.github.io/chat-financeiro-mcp/) | JavaScript, MCP, GitHub Pages |
+| [Segundo Cérebro — Agentes de IA](https://github.com/0Tavinn/segundo-cerebro-agentes-ia) | Base de conhecimento sobre agentes de IA com fontes curadas, mapa mental, guia de estudos e slides | Gemini Notebook, pesquisa aplicada |
+| [Game Copilot](https://github.com/0Tavinn/dio-spec-driven-development-hands-on) | Copiloto que recomenda jogadas para dois jogos a partir de wikis próprias, com spec e tickets via issues e PRs | NestJS, TypeScript, agentes de IA |
+
+## Experiência
+
+- **Desenvolvedor Web / Analista de Projetos** — jan/2025 a jun/2026
+- **Estagiário de TI — SER Educacional (EAD)** — jun/2024 a dez/2024
+
+## Formação e certificações
+
+- **Ciência da Computação** — UNINASSAU (2023–2026)
+- **Bootcamp Santander — Dados com Python e IA** (DIO) — concluído
+- **Bootcamp Accenture — Python para Análise e Automação de Dados** (DIO) — concluído
+- **Bootcamp Bradesco — Agentes de IA do Zero à Prática** (DIO) — concluído
+- **Bootcamp CI&T — Jornada GenAI** (DIO) — em andamento
+- **OPSWAT Introduction to CIP** e **Cybersecurity Fundamentals Associate** — certificações com badge no Credly
+- Cursos complementares em Agentes Autônomos (Agentic AI), Big Data & Analytics, Business Intelligence, Cloud Fundamentals e Engenharia de Software
+
+## Contato
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
+[![E-mail](https://img.shields.io/badge/luizota32%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,55:155e75,100:0f172a&height=110&section=footer" alt="" width="100%" />
+
+</div>
