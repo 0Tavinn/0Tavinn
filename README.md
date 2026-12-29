@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:155e75,100:0ea5e9&height=220&section=header&text=Luiz%20Ot%C3%A1vio&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-stack%20%7C%20Dados%20%26%20IA&descAlignY=60&descSize=20" alt="Luiz Otávio — Desenvolvedor Full-stack, Dados e IA" width="100%" />
+<img src="assets/banner.svg" alt="Luiz Otávio — Desenvolvedor Full-stack, Dados e IA" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tavinn_o/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
 ![Recife](https://img.shields.io/badge/Recife%2FPE%20%C2%B7%20Remoto%20Brasil-155e75?style=for-the-badge&logo=googlemaps&logoColor=white)
@@ -92,9 +93,10 @@ Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![Instagram](https://img.shields.io/badge/%40tavinn__o-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tavinn_o/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
 [![E-mail](https://img.shields.io/badge/luizota32%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,55:155e75,100:0f172a&height=110&section=footer" alt="" width="100%" />
+<img src="assets/footer.svg" alt="" width="100%" />
 
 </div>
