@@ -84,7 +84,6 @@ Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**
 - **Bootcamp Santander — Dados com Python e IA** (DIO) — concluído
 - **Bootcamp Accenture — Python para Análise e Automação de Dados** (DIO) — concluído
 - **Bootcamp Bradesco — Agentes de IA do Zero à Prática** (DIO) — concluído
-- **Bootcamp CI&T — Jornada GenAI** (DIO) — em andamento
 - **OPSWAT Introduction to CIP** e **Cybersecurity Fundamentals Associate** — certificações com badge no Credly
 - Cursos complementares em Agentes Autônomos (Agentic AI), Big Data & Analytics, Business Intelligence, Cloud Fundamentals e Engenharia de Software
 
