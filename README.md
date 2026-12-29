@@ -88,6 +88,26 @@ Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**
 - **OPSWAT Introduction to CIP** e **Cybersecurity Fundamentals Associate** — certificações com badge no Credly
 - **Cursos complementares concluídos na FIAP:** Agentes Autônomos (Agentic AI), Big Data & Analytics, Blockchain Advanced, Business Intelligence (BI), Cloud Fundamentals, Administration and Solution Architect e Engenharia de Software
 
+<div align="center">
+
+<img src="assets/opswat-icip.png" alt="Badge OPSWAT Introduction to Critical Infrastructure Protection (ICIP)" width="130" />
+
+<sub><strong>OPSWAT Introduction to Critical Infrastructure Protection (ICIP)</strong></sub>
+
+</div>
+
+## Contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0Tavinn/0Tavinn/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0Tavinn/0Tavinn/output/github-contribution-grid-snake.svg" />
+  <img alt="Animação das minhas contribuições no GitHub" src="https://raw.githubusercontent.com/0Tavinn/0Tavinn/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
 ## Contato
 
 <div align="center">
