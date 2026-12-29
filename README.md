@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Luiz Otávio — Desenvolvedor Full-stack, Dados e IA" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-azevedo/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tavinn_o/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
@@ -112,7 +112,7 @@ Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-745538270/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-otavio-azevedo/)
 [![Instagram](https://img.shields.io/badge/%40tavinn__o-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tavinn_o/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-luiz-otavio.vercel.app/)
 [![E-mail](https://img.shields.io/badge/luizota32%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizota32@gmail.com)
