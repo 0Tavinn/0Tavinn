@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Desenvolvedor **Full-stack** formado em **Ciência da Computação (UNINASSAU)**, com experiência profissional em desenvolvimento web e análise de projetos, e atuação crescente em **dados e inteligência artificial**  de painéis e modelos de machine learning a agentes de IA com function calling e MCP.
+Desenvolvedor **Full-stack** formado em **Ciência da Computação, com experiência profissional em desenvolvimento web e análise de projetos, e atuação crescente em **dados e inteligência artificial**  de painéis e modelos de machine learning a agentes de IA com function calling e MCP.
 
 - Experiência com aplicações web completas: front-end em React/Next.js, back-end em Node.js, Python e C#/.NET, APIs REST e bancos SQL
 - Projetos recentes em análise de dados, detecção de fraude com machine learning e assistentes/agentes de IA
