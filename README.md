@@ -77,7 +77,8 @@ Desenvolvedor **Full-stack** formado em Ciência da Computação, com experiênc
 ## Experiência
 
 - **Desenvolvedor Web / Analista de Projetos** — jan/2025 a jun/2026
-- **Estagiário de TI — SER Educacional (EAD)** — jun/2024 a dez/2024
+- **Estagiário de TI — SER Educacional (EAD)** — Ago/2024 a dez/2024
+- **Estagiário de TI — Realize Consig** — Mar/2024 a Jul/2024
 
 ## Formação e certificações
 
